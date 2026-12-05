@@ -1,4 +1,5 @@
 /*
+funziona con il 2ndo mac 
 un softwear 
 di calcolo scientifico 
 un  insieme di calcolatrice 
