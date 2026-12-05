@@ -1,5 +1,5 @@
 /*
-funziona con il 2ndo mac 
+funziona con il 2ndo mac git config user.email "EMAIL"
 un softwear 
 di calcolo scientifico 
 un  insieme di calcolatrice 
