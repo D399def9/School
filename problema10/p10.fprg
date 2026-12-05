@@ -1,0 +1,47 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="PrezzoBiglietto"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Calcolo prezzo biglietto in base all'eta"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="eta" type="Integer" array="False" size=""/>
+            <declare name="prezzo" type="Real" array="False" size=""/>
+
+            <output expression="&quot;Eta': &quot;" newline="True"/>
+            <input variable="eta"/>
+
+            <if expression="eta &lt; 6">
+                <then>
+                    <assign variable="prezzo" expression="0"/>
+                </then>
+                <else>
+                    <if expression="eta &lt; 18">
+                        <then>
+                            <assign variable="prezzo" expression="6.00"/>
+                        </then>
+                        <else>
+                            <if expression="eta &lt; 65">
+                                <then>
+                                    <assign variable="prezzo" expression="9.00"/>
+                                </then>
+                                <else>
+                                    <assign variable="prezzo" expression="6.50"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+
+            <output expression="&quot;Prezzo biglietto: &quot; &amp; prezzo &amp; &quot; euro&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

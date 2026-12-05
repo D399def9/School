@@ -1,0 +1,107 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="NomeMese"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Visualizza il nome del mese in base al numero inserito"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Mese" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Inserisci il numero del mese: &quot;" newline="True"/>
+            <input variable="Mese"/>
+
+            <if expression="Mese = 1">
+                <then>
+                    <output expression="&quot;Gennaio&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="Mese = 2">
+                        <then>
+                            <output expression="&quot;Febbraio&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="Mese = 3">
+                                <then>
+                                    <output expression="&quot;Marzo&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="Mese = 4">
+                                        <then>
+                                            <output expression="&quot;Aprile&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <if expression="Mese = 5">
+                                                <then>
+                                                    <output expression="&quot;Maggio&quot;" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <if expression="Mese = 6">
+                                                        <then>
+                                                            <output expression="&quot;Giugno&quot;" newline="True"/>
+                                                        </then>
+                                                        <else>
+                                                            <if expression="Mese = 7">
+                                                                <then>
+                                                                    <output expression="&quot;Luglio&quot;" newline="True"/>
+                                                                </then>
+                                                                <else>
+                                                                    <if expression="Mese = 8">
+                                                                        <then>
+                                                                            <output expression="&quot;Agosto&quot;" newline="True"/>
+                                                                        </then>
+                                                                        <else>
+                                                                            <if expression="Mese = 9">
+                                                                                <then>
+                                                                                    <output expression="&quot;Settembre&quot;" newline="True"/>
+                                                                                </then>
+                                                                                <else>
+                                                                                    <if expression="Mese = 10">
+                                                                                        <then>
+                                                                                            <output expression="&quot;Ottobre&quot;" newline="True"/>
+                                                                                        </then>
+                                                                                        <else>
+                                                                                            <if expression="Mese = 11">
+                                                                                                <then>
+                                                                                                    <output expression="&quot;Novembre&quot;" newline="True"/>
+                                                                                                </then>
+                                                                                                <else>
+                                                                                                    <if expression="Mese = 12">
+                                                                                                        <then>
+                                                                                                            <output expression="&quot;Dicembre&quot;" newline="True"/>
+                                                                                                        </then>
+                                                                                                        <else>
+                                                                                                            <output expression="&quot;Errore del numero inserito&quot;" newline="True"/>
+                                                                                                        </else>
+                                                                                                    </if>
+                                                                                                </else>
+                                                                                            </if>
+                                                                                        </else>
+                                                                                    </if>
+                                                                                </else>
+                                                                            </if>
+                                                                        </else>
+                                                                    </if>
+                                                                </else>
+                                                            </if>
+                                                        </else>
+                                                    </if>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

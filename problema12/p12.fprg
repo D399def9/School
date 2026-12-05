@@ -1,0 +1,30 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="MaggiorenneMinorenne"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Verifica se una persona e maggiorenne o minorenne"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="eta" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Inserisci l'eta': &quot;" newline="True"/>
+            <input variable="eta"/>
+
+            <if expression="eta &gt;= 18">
+                <then>
+                    <output expression="&quot;Maggiorenne&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Minorenne&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

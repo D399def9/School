@@ -1,0 +1,41 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Congettura di Collatz"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Applica la congettura di Collatz"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Inserisci un numero positivo: &quot;" newline="True"/>
+            <input variable="n"/>
+
+            <if expression="n &gt; 0">
+                <then>
+                    <while expression="n &lt;&gt; 1">
+                        <if expression="n % 2 = 0">
+                            <then>
+                                <assign variable="n" expression="n / 2"/>
+                                <output expression="&quot;Valido pari: &quot; &amp; n" newline="True"/>
+                            </then>
+                            <else>
+                                <assign variable="n" expression="3 * n + 1"/>
+                                <output expression="&quot;Valido dispari: &quot; &amp; n" newline="True"/>
+                            </else>
+                        </if>
+                    </while>
+                </then>
+                <else>
+                    <output expression="&quot;Numero non valido: inserisci un numero positivo.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

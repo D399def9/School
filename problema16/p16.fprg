@@ -1,0 +1,52 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Classificazione triangolo"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Classifica un triangolo in base ai suoi lati"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="lato1" type="Integer" array="False" size=""/>
+            <declare name="lato2" type="Integer" array="False" size=""/>
+            <declare name="lato3" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Inserisci il primo lato:&quot;" newline="True"/>
+            <input variable="lato1"/>
+
+            <output expression="&quot;Inserisci il secondo lato:&quot;" newline="True"/>
+            <input variable="lato2"/>
+
+            <output expression="&quot;Inserisci il terzo lato:&quot;" newline="True"/>
+            <input variable="lato3"/>
+
+            <if expression="lato1 &lt;= 0 or lato2 &lt;= 0 or lato3 &lt;= 0 or lato1 + lato2 &lt;= lato3 or lato1 + lato3 &lt;= lato2 or lato2 + lato3 &lt;= lato1">
+                <then>
+                    <output expression="&quot;I lati inseriti non formano un triangolo.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="lato1 = lato2 and lato2 = lato3">
+                        <then>
+                            <output expression="&quot;Triangolo equilatero.&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="lato1 = lato2 or lato1 = lato3 or lato2 = lato3">
+                                <then>
+                                    <output expression="&quot;Triangolo isoscele.&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;Triangolo scaleno.&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,44 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Media voti materie"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Calcola la media dei voti delle materie"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="voto" type="Real" array="False" size=""/>
+            <declare name="somma" type="Real" array="False" size=""/>
+            <declare name="media" type="Real" array="False" size=""/>
+
+            <assign variable="somma" expression="0"/>
+
+            <output expression="&quot;Quante materie hai?&quot;" newline="True"/>
+            <input variable="N"/>
+
+            <if expression="N &gt; 0">
+                <then>
+                    <for variable="i" start="1" end="N" step="1">
+                        <output expression="&quot;Inserisci un voto:&quot;" newline="True"/>
+                        <input variable="voto"/>
+                        <assign variable="somma" expression="somma + voto"/>
+                    </for>
+
+                    <assign variable="media" expression="somma / N"/>
+
+                    <output expression="&quot;La media dei voti e': &quot; &amp; media" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Numero di materie non valido.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

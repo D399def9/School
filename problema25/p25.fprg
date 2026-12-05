@@ -1,0 +1,38 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Gioco dei dadi"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Gioco dei dadi con utente e computer"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="cont" type="Integer" array="False" size=""/>
+            <declare name="d1" type="Integer" array="False" size=""/>
+            <declare name="d2" type="Integer" array="False" size=""/>
+            <declare name="somma" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;.....Gioco dei dadi.....&quot;" newline="True"/>
+
+            <for variable="cont" start="1" end="10" step="1">
+                <assign variable="d1" expression="Random(6) + 1"/>
+                <assign variable="d2" expression="Random(6) + 1"/>
+                <assign variable="somma" expression="d1 + d2"/>
+
+                <if expression="cont % 2 &lt;&gt; 0">
+                    <then>
+                        <output expression="&quot;Round: &quot; &amp; cont &amp; &quot;, lancio dell'utente, dado 1: &quot; &amp; d1 &amp; &quot;, dado 2: &quot; &amp; d2 &amp; &quot;, somma: &quot; &amp; somma" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Round: &quot; &amp; cont &amp; &quot;, lancio del computer, dado 1: &quot; &amp; d1 &amp; &quot;, dado 2: &quot; &amp; d2 &amp; &quot;, somma: &quot; &amp; somma" newline="True"/>
+                    </else>
+                </if>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,124 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="SegnoZodiacale"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Calcolo del segno zodiacale dalla data di nascita"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="mese, giorno" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Inserisci il mese di nascita (1-12): &quot;" newline="True"/>
+            <input variable="mese"/>
+
+            <output expression="&quot;Inserisci il giorno di nascita: &quot;" newline="True"/>
+            <input variable="giorno"/>
+
+            <if expression="mese &lt; 1 or mese &gt; 12">
+                <then>
+                    <output expression="&quot;Mese non valido.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="(mese = 1 or mese = 3 or mese = 5 or mese = 7 or mese = 8 or mese = 10 or mese = 12) and (giorno &lt; 1 or giorno &gt; 31) or (mese = 4 or mese = 6 or mese = 9 or mese = 11) and (giorno &lt; 1 or giorno &gt; 30) or mese = 2 and (giorno &lt; 1 or giorno &gt; 29)">
+                        <then>
+                            <output expression="&quot;Giorno non valido.&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="(mese = 1 and giorno &lt;= 19) or (mese = 12 and giorno &gt;= 22)">
+                                <then>
+                                    <output expression="&quot;Capricorno&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="(mese = 1 and giorno &gt;= 20) or (mese = 2 and giorno &lt;= 18)">
+                                        <then>
+                                            <output expression="&quot;Acquario&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <if expression="(mese = 2 and giorno &gt;= 19) or (mese = 3 and giorno &lt;= 20)">
+                                                <then>
+                                                    <output expression="&quot;Pesci&quot;" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <if expression="(mese = 3 and giorno &gt;= 21) or (mese = 4 and giorno &lt;= 19)">
+                                                        <then>
+                                                            <output expression="&quot;Ariete&quot;" newline="True"/>
+                                                        </then>
+                                                        <else>
+                                                            <if expression="(mese = 4 and giorno &gt;= 20) or (mese = 5 and giorno &lt;= 20)">
+                                                                <then>
+                                                                    <output expression="&quot;Toro&quot;" newline="True"/>
+                                                                </then>
+                                                                <else>
+                                                                    <if expression="(mese = 5 and giorno &gt;= 21) or (mese = 6 and giorno &lt;= 20)">
+                                                                        <then>
+                                                                            <output expression="&quot;Gemelli&quot;" newline="True"/>
+                                                                        </then>
+                                                                        <else>
+                                                                            <if expression="(mese = 6 and giorno &gt;= 21) or (mese = 7 and giorno &lt;= 22)">
+                                                                                <then>
+                                                                                    <output expression="&quot;Cancro&quot;" newline="True"/>
+                                                                                </then>
+                                                                                <else>
+                                                                                    <if expression="(mese = 7 and giorno &gt;= 23) or (mese = 8 and giorno &lt;= 22)">
+                                                                                        <then>
+                                                                                            <output expression="&quot;Leone&quot;" newline="True"/>
+                                                                                        </then>
+                                                                                        <else>
+                                                                                            <if expression="(mese = 8 and giorno &gt;= 23) or (mese = 9 and giorno &lt;= 22)">
+                                                                                                <then>
+                                                                                                    <output expression="&quot;Vergine&quot;" newline="True"/>
+                                                                                                </then>
+                                                                                                <else>
+                                                                                                    <if expression="(mese = 9 and giorno &gt;= 23) or (mese = 10 and giorno &lt;= 22)">
+                                                                                                        <then>
+                                                                                                            <output expression="&quot;Bilancia&quot;" newline="True"/>
+                                                                                                        </then>
+                                                                                                        <else>
+                                                                                                            <if expression="(mese = 10 and giorno &gt;= 23) or (mese = 11 and giorno &lt;= 21)">
+                                                                                                                <then>
+                                                                                                                    <output expression="&quot;Scorpione&quot;" newline="True"/>
+                                                                                                                </then>
+                                                                                                                <else>
+                                                                                                                    <if expression="(mese = 11 and giorno &gt;= 22) or (mese = 12 and giorno &lt;= 21)">
+                                                                                                                        <then>
+                                                                                                                            <output expression="&quot;Sagittario&quot;" newline="True"/>
+                                                                                                                        </then>
+                                                                                                                        <else>
+                                                                                                                            <output expression="&quot;Data non valida.&quot;" newline="True"/>
+                                                                                                                        </else>
+                                                                                                                    </if>
+                                                                                                                </else>
+                                                                                                            </if>
+                                                                                                        </else>
+                                                                                                    </if>
+                                                                                                </else>
+                                                                                            </if>
+                                                                                        </else>
+                                                                                    </if>
+                                                                                </else>
+                                                                            </if>
+                                                                        </else>
+                                                                    </if>
+                                                                </else>
+                                                            </if>
+                                                        </else>
+                                                    </if>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

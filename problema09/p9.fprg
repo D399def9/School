@@ -1,0 +1,30 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="CalcoloSconto"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Calcolo dello sconto e del prezzo finale"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="prezzo, percentuale, sconto, prezzoFinale" type="Real" array="False" size=""/>
+
+            <output expression="&quot;Prezzo originale: &quot;" newline="True"/>
+            <input variable="prezzo"/>
+
+            <output expression="&quot;Percentuale di sconto: &quot;" newline="True"/>
+            <input variable="percentuale"/>
+
+            <assign variable="sconto" expression="prezzo * percentuale / 100"/>
+            <assign variable="prezzoFinale" expression="prezzo - sconto"/>
+
+            <output expression="&quot;Sconto: &quot; &amp; sconto" newline="True"/>
+            <output expression="&quot;Prezzo finale: &quot; &amp; prezzoFinale" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

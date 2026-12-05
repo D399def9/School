@@ -1,0 +1,30 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Intervallo1a10"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Verifica se un numero e compreso tra 1 e 10"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Inserisci un numero intero: &quot;" newline="True"/>
+            <input variable="numero"/>
+
+            <if expression="numero &gt;= 1 and numero &lt;= 10">
+                <then>
+                    <output expression="&quot;Il numero &quot; &amp; numero &amp; &quot; e' compreso tra 1 e 10.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Il numero &quot; &amp; numero &amp; &quot; NON e' compreso tra 1 e 10.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

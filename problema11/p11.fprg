@@ -1,0 +1,40 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="NumeroMaggiore"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Confronto tra due numeri"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Real" array="False" size=""/>
+
+            <output expression="&quot;Primo numero: &quot;" newline="True"/>
+            <input variable="a"/>
+
+            <output expression="&quot;Secondo numero: &quot;" newline="True"/>
+            <input variable="b"/>
+
+            <if expression="a &gt; b">
+                <then>
+                    <output expression="&quot;Il piu' grande e' &quot; &amp; a" newline="True"/>
+                </then>
+                <else>
+                    <if expression="b &gt; a">
+                        <then>
+                            <output expression="&quot;Il piu' grande e' &quot; &amp; b" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;I numeri sono uguali&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

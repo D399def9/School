@@ -1,0 +1,35 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Tabellina"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Calcola la tabellina di un numero"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="tabellina" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Inserisci la tabellina che vuoi (1-10):&quot;" newline="True"/>
+            <input variable="n"/>
+
+            <if expression="n &gt;= 1 and n &lt;= 10">
+                <then>
+                    <for variable="i" start="1" end="10" step="1">
+                        <assign variable="tabellina" expression="n * i"/>
+                        <output expression="tabellina" newline="True"/>
+                    </for>
+                </then>
+                <else>
+                    <output expression="&quot;Numero non valido: inserisci un numero da 1 a 10.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

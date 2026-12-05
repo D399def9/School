@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="problema1"/>
+        <attribute name="authors" value="greyhound"/>
+        <attribute name="about" value="Calcolo area dalla lunghezza della circonferenza"/>
+        <attribute name="saved" value="2026-11-17 09:00:00 AM"/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="L, D, R, A" type="Real" array="False" size=""/>
+            <output expression="&quot;Inserisci la lunghezza della circonferenza: &quot;" newline="True"/>
+            <input variable="L"/>
+            <assign variable="D" expression="L / 3.14"/>
+            <assign variable="R" expression="D / 2"/>
+            <assign variable="A" expression="(R * R) * 3.14"/>
+            <output expression="&quot;L'area della circonferenza è: &quot; &amp;&amp; A" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>   

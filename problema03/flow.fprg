@@ -1,0 +1,28 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Quadrato"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Calcolo area e perimetro del quadrato"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="lato, area, perimetro" type="Real" array="False" size=""/>
+
+            <output expression="&quot;Inserisci la misura del lato del quadrato: &quot;" newline="True"/>
+            <input variable="lato"/>
+
+            <assign variable="area" expression="lato * lato"/>
+            <assign variable="perimetro" expression="4 * lato"/>
+
+            <output expression="&quot;--- Risultati ---&quot;" newline="True"/>
+            <output expression="&quot;Area del quadrato: &quot; &amp;&amp; area" newline="True"/>
+            <output expression="&quot;Perimetro del quadrato: &quot; &amp;&amp; perimetro" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

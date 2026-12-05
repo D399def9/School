@@ -1,0 +1,41 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ConversioneOreMinuti"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Conversione delle ore in minuti"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="O, M, MT" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Inserisci le ore: &quot;" newline="True"/>
+            <input variable="O"/>
+
+            <if expression="O &gt;= 0 and O &lt;= 24">
+                <then>
+                    <output expression="&quot;Inserisci i minuti: &quot;" newline="True"/>
+                    <input variable="M"/>
+
+                    <if expression="M &gt;= 0 and M &lt; 60">
+                        <then>
+                            <assign variable="MT" expression="O * 60 + M"/>
+                            <output expression="&quot;I minuti totali sono: &quot; &amp; MT" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;I minuti inseriti non sono validi. Riprova.&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;Le ore inserite non sono valide. Riprova.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

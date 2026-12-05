@@ -1,0 +1,43 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Conversione decimale binario"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Trasforma un numero decimale in binario"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="r" type="Integer" array="False" size=""/>
+            <declare name="B" type="Integer" array="False" size=""/>
+            <declare name="P" type="Integer" array="False" size=""/>
+
+            <assign variable="B" expression="0"/>
+            <assign variable="P" expression="1"/>
+
+            <output expression="&quot;Scrivi un numero: &quot;" newline="True"/>
+            <input variable="n"/>
+
+            <if expression="n &gt; 0">
+                <then>
+                    <while expression="n &gt; 0">
+                        <assign variable="r" expression="n % 2"/>
+                        <assign variable="n" expression="n / 2"/>
+                        <assign variable="B" expression="B + r * P"/>
+                        <assign variable="P" expression="P * 10"/>
+                    </while>
+
+                    <output expression="B" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Inserisci un numero maggiore di 0&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

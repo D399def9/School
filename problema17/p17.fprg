@@ -1,0 +1,27 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Somma primi 50 numeri"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Calcola la somma dei numeri da 0 a 50"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="Somma" type="Integer" array="False" size=""/>
+
+            <assign variable="Somma" expression="0"/>
+
+            <for variable="i" start="0" end="50" step="1">
+                <assign variable="Somma" expression="Somma + i"/>
+            </for>
+
+            <output expression="&quot;La somma dei primi 50 numeri è: &quot; &amp; Somma" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

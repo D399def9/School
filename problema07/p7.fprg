@@ -1,0 +1,51 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ConversioneTemperature"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Conversione da Celsius a Fahrenheit e viceversa"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="scelta" type="Integer" array="False" size=""/>
+            <declare name="temperatura, risultato" type="Real" array="False" size=""/>
+
+            <output expression="&quot;Scegli la conversione:&quot;" newline="True"/>
+            <output expression="&quot;1. Da Celsius a Fahrenheit&quot;" newline="True"/>
+            <output expression="&quot;2. Da Fahrenheit a Celsius&quot;" newline="True"/>
+            <output expression="&quot;Inserisci 1 o 2: &quot;" newline="True"/>
+            <input variable="scelta"/>
+
+            <if expression="scelta = 1">
+                <then>
+                    <output expression="&quot;Inserisci la temperatura in Celsius: &quot;" newline="True"/>
+                    <input variable="temperatura"/>
+
+                    <assign variable="risultato" expression="(temperatura * 9 / 5) + 32"/>
+
+                    <output expression="temperatura &amp; &quot; C corrispondono a &quot; &amp; risultato &amp; &quot; F&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="scelta = 2">
+                        <then>
+                            <output expression="&quot;Inserisci la temperatura in Fahrenheit: &quot;" newline="True"/>
+                            <input variable="temperatura"/>
+
+                            <assign variable="risultato" expression="(temperatura - 32) * 5 / 9"/>
+
+                            <output expression="temperatura &amp; &quot; F corrispondono a &quot; &amp; risultato &amp; &quot; C&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Scelta non valida!&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

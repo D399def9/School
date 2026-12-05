@@ -1,0 +1,38 @@
+
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="contapari"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Conteggio numeri pari e dispari"/>
+        <attribute name="saved" value=""/>
+        <attribute name="created" value=""/>
+        <attribute name="edited" value=""/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, contapari, contadispari, i" type="Integer" array="False" size=""/>
+
+            <assign variable="contapari" expression="0"/>
+            <assign variable="contadispari" expression="0"/>
+
+            <for variable="i" start="0" end="10" step="1">
+                <assign variable="n" expression="Random(100)"/>
+
+                <output expression="n" newline="True"/>
+
+                <if expression="n % 2 = 0">
+                    <then>
+                        <assign variable="contapari" expression="contapari + 1"/>
+                    </then>
+                    <else>
+                        <assign variable="contadispari" expression="contadispari + 1"/>
+                    </else>
+                </if>
+            </for>
+
+            <output expression="&quot;Pari: &quot; &amp;&amp; contapari &amp;&amp; &quot; - Dispari: &quot; &amp;&amp; contadispari" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
