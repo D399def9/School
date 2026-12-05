@@ -7,9 +7,6 @@ dovremmo avere
 dei menu per fare vedere le funzioni , 
 il menu principale sara fatta con i tipi di funzioni calcolatrici che abbiamo poi per ogni opsione avre delle menu individualmente
 le operazioni verrano fatte con i funzioni
-   caiooo
-
-   ooooooo
 */
 #include<stdio.h>
 #include <math.h>
