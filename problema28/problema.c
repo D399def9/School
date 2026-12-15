@@ -7,10 +7,16 @@ un  insieme di calcolatrice
 
 
 
+
+questo e una prova per git 
+
+
+
+
 dovremmo avere 
 dei menu per fare vedere le funzioni , 
 il menu principale sara fatta con i tipi di funzioni calcolatrici che abbiamo poi per ogni opsione avre delle menu individualmente
-le operazioni verrano fatte con i funzioni
+le operazioni verrano fatte con i funzioni    prova dalla scuola
 */
 #include<stdio.h>
 #include <math.h>
