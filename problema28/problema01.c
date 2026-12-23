@@ -36,7 +36,7 @@ double radice(double n1) {
 int M_C_M(void){
   int 
 }
-void MenuPrincipale(void) {
+int MenuPrincipale() {
 
     printf(" __________________________________________ \n");
     printf("|  _____CALCOLATRICE MULTIFUNZIONALE_____  |\n");
@@ -55,7 +55,7 @@ void MenuPrincipale(void) {
     printf("|__________________________________________|\n");
 
 }
-void MenuAritmetica(void) {
+int MenuAritmetica() {
 
     printf(" __________________________________________ \n");
     printf("|       _____CALCOLI ARITMETICI_____       |\n");
@@ -72,12 +72,11 @@ void MenuAritmetica(void) {
     printf("|                                          |\n");
     printf("|                                          |\n");
     printf("|__________________________________________|\n");
-
+    
 }
-void MenuGeometria(void) {
-
-    printf(" __________________________________________ \n");
-    printf("|       _____CALCOLI GEOMETRICI_____       |\n");
+int MenuGeometria() {
+    printf(" __________________________________________ \n");
+    printf("|       _____CALCOLI GEOMETRICI_____       |\n");
     printf("|__________________________________________|\n");
     printf("|                                          |\n");
     printf("|  Menu Funzioni:                          |\n");
