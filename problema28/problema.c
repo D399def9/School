@@ -33,33 +33,10 @@ double radice(double n1) {
     if (n1 < 0) return -1;
     return sqrt(n1);
 }
-int Menu_c_m() {
- int scelta;
-
-      printf(" __________________________________________ \n");
-      printf("|  _____CALCOLATRICE MULTIFUNZIONALE_____  |\n");
-      printf("|__________________________________________|\n");
-      printf("|                                          |\n");
-      printf("|  Menu Generale:                          |\n");
-      printf("|   (1) Calcolatrice Aritmetica            |\n");
-      printf("|   (2) Calcolatrice Geometrica            |\n");
-      printf("|   (3) Statistica                         |\n");
-      printf("|   (4) Trigonometria                      |\n");
-      printf("|   (0) Esci                               |\n");
-      printf("|                                          |\n");
-      printf("|                                          |\n");
-      printf("|                                          |\n");
-      printf("|                                          |\n");
-      printf("|__________________________________________|\n");
-
-        printf("Inserisci la tua scelta: ");
-          scanf("%d", &scelta);
-          return scelta;
+int M_C_M(void){
+  int 
 }
-int menuCA(){
 
-                                                                                                                                                                                                                                               
-}
 
 int main()
     {
