@@ -4,14 +4,7 @@ un softwear
 di calcolo scientifico 
 un  insieme di calcolatrice 
 
-
-
-
-
 questo e una prova per git 
-
-
-
 
 dovremmo avere 
 dei menu per fare vedere le funzioni , 
